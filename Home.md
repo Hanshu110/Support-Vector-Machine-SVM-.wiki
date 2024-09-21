@@ -26,26 +26,24 @@ pip install opencv-python scikit-learn numpy matplotlib seaborn
 #### **4. How to Run:**
 
 1. **Prepare the Dataset:**
-   - Organize your dataset into two folders: one containing images of healthy plants (e.g., `healthy_plants`) and another for diseased plants (e.g., `diseased_plants`).
+   - Organize your dataset into three folders: one containing images of healthy plants (e.g., `healthy_plants`), another for diseased plants (e.g., `diseased_plants`) and another for containing the images of plants for prediction (e.g., `input_images`).
    
 2. **Update Image Paths:**
    In the provided code, update the paths to your image folders:
    ```python
    healthy_image_folder = 'path_to_healthy_images'
    diseased_image_folder = 'path_to_diseased_images'
+   input_images = 'path_to_input_images'
    ```
 
 3. **Run the Python Script:**
    Save the code in a `.py` file (e.g., `svm_plant_classifier.py`) and execute it from the terminal:
    ```bash
-   python svm_plant_classifier.py
+   python svm_plant_prediction.py
    ```
 
 4. **Visual Output:**
    After running the code, you will see:
    - **Confusion Matrix**: A graphical representation of the correct and incorrect predictions.
    - **ROC Curve**: A graph showing the trade-off between sensitivity (true positive rate) and specificity (false positive rate).
-
-#### **5. Example Output:**
-
-Upon successful execution, the script will output metrics like **accuracy**, and graphical results such as the confusion matrix and the ROC curve, which help evaluate the model’s performance in distinguishing between healthy and diseased plants.
+   - **Result** : showing input plants images health condition (Healthy / Diseased). 
